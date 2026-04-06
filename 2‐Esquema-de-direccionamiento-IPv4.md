@@ -1,4 +1,4 @@
-## 🌍 2. Esquema de direccionamiento IPv4
+## 2. Esquema de direccionamiento IPv4
 
 Se diseñó el direccionamiento considerando los requerimientos de hosts por VLAN.
 
