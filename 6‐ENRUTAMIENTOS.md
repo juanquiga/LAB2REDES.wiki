@@ -1,0 +1,5 @@
+##  6. Enrutamiento
+
+```bash
+router ospf 1
+network 192.168.0.0 0.0.255.255 area 0
