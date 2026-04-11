@@ -14,11 +14,11 @@ Se realizó el montaje de la topología propuesta utilizando los siguientes disp
 
 La topología se construyó siguiendo el diseño lógico planteado en la guía, asegurando la correcta interconexión entre redes LAN, WLAN y enlaces WAN.
 
-📸 *[Agregar captura de la topología completa]*
+ *[Agregar captura de la topología completa]*
 
 ---
 
-### 🌍 1.2 Diseño del esquema de direccionamiento IPv4
+###  1.2 Diseño del esquema de direccionamiento IPv4
 
 Se utilizó subneteo VLSM para optimizar el uso de direcciones IP según los requerimientos de cada VLAN.
 
@@ -38,7 +38,6 @@ Se asignaron bloques de direcciones según la cantidad de hosts necesarios:
 | 65 | 192.168.12.0/24 | 255.255.255.0 | 254 |
 | 99 | 192.168.11.0/24 | 255.255.255.0 | 254 |
 
- *[Agregar tabla completa de direccionamiento]*
 
 ---
 
