@@ -14,7 +14,8 @@ Se realizó el montaje de la topología propuesta utilizando los siguientes disp
 
 La topología se construyó siguiendo el diseño lógico planteado en la guía, asegurando la correcta interconexión entre redes LAN, WLAN y enlaces WAN.
 
- *[Agregar captura de la topología completa]*
+![WhatsApp Image 2026-04-11 at 15 41 18](https://github.com/user-attachments/assets/dde3c5f6-a2c4-4166-9df8-eb68606a6cb2)
+
 
 ---
 
