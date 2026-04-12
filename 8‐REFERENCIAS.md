@@ -31,6 +31,7 @@
 - OpenAI. (2026). *ChatGPT (modelo GPT-5.3)*.  
   Utilizado como apoyo en la redacción y comprensión de conceptos técnicos.  
   https://chat.openai.com  
+https://chatgpt.com/share/69db1614-0828-83e9-864f-27ed440f6b75
 
 - Anthropic. (2026). *Claude AI*.  
   Utilizado como apoyo en la estructuración y validación de información.  
