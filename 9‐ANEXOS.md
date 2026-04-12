@@ -1,29 +1,11 @@
 ## CONFIGURACIONES DE DISPOSITIVOS 
 
-[Router1_running-config.txt](https://github.com/user-attachments/files/26511050/Router1_running-config.txt)
-
-
-[Router2_running-config.txt](https://github.com/user-attachments/files/26511051/Router2_running-config.txt)
-
-
-[Router3_running-config.txt](https://github.com/user-attachments/files/26511052/Router3_running-config.txt)
-
-
-[Router6_running-config.txt](https://github.com/user-attachments/files/26511053/Router6_running-config.txt)
-
-
-[Switch0_running-config.txt](https://github.com/user-attachments/files/26511055/Switch0_running-config.txt)
-
-
-[Router0_running-config.txt](https://github.com/user-attachments/files/26511056/Router0_running-config.txt)
-
-
-[Switch1_running-config.txt](https://github.com/user-attachments/files/26511057/Switch1_running-config.txt)
-
-
-[Switch2_running-config.txt](https://github.com/user-attachments/files/26511058/Switch2_running-config.txt)
-
-
-[Switch3_running-config.txt](https://github.com/user-attachments/files/26511059/Switch3_running-config.txt)
-
-
+[Router0_running-config (1).txt](https://github.com/user-attachments/files/26650155/Router0_running-config.1.txt)
+[Router1_running-config (1).txt](https://github.com/user-attachments/files/26650156/Router1_running-config.1.txt)
+[Router2_running-config (1).txt](https://github.com/user-attachments/files/26650157/Router2_running-config.1.txt)
+[Switch1_running-config (1).txt](https://github.com/user-attachments/files/26650159/Switch1_running-config.1.txt)
+[Switch2_running-config (1).txt](https://github.com/user-attachments/files/26650160/Switch2_running-config.1.txt)
+[Switch3_running-config (1).txt](https://github.com/user-attachments/files/26650161/Switch3_running-config.1.txt)
+[Router3_running-config (1).txt](https://github.com/user-attachments/files/26650163/Router3_running-config.1.txt)
+[Router6_running-config (1).txt](https://github.com/user-attachments/files/26650164/Router6_running-config.1.txt)
+[Switch0_running-config (1).txt](https://github.com/user-attachments/files/26650165/Switch0_running-config.1.txt)
