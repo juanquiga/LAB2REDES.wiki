@@ -12,7 +12,7 @@ Con esto se confirmó que cada equipo obtuvo correctamente su dirección IP, má
 
 Luego se comprobó la conectividad básica con:
 ```bash
-ping 192.168.X.1
+ping "
 ```
 Esto permitió validar la comunicación con el gateway, la conectividad dentro de la misma VLAN y entre diferentes VLANs gracias al enrutamiento inter-VLAN.
 
@@ -46,9 +46,6 @@ show ip nat translations
 ```
 Confirmando el funcionamiento del NAT dinámico (PAT) y la conversión de direcciones privadas a públicas.
 
-El servicio DNS se validó con:
-```bash
-nslookup dtj.net
 ```
 Verificando la correcta resolución del dominio a su dirección IP.
 
@@ -60,7 +57,7 @@ Confirmando el funcionamiento del servicio HTTP y su integración con DNS.
 
 Finalmente, el acceso remoto se verificó mediante:
 ```bash
-telnet 192.168.X.X
+telnet "
 ```
 Comprobando que los dispositivos permiten administración remota correctamente.
 
